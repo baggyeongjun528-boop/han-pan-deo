@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>한 판 더</title>
+<meta name="description" content="세트와 무게를 기록하고 원판 조합, 근육 피로도, 휴식 시간을 알려주는 운동 기록 앱">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141415" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="한 판 더">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<main id="view"></main>
+<div id="rest" hidden></div>
+<nav id="tabs" aria-label="주요 화면"></nav>
+<div id="toast" popover="manual" role="status"></div>
+<noscript>이 앱은 자바스크립트가 필요합니다.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

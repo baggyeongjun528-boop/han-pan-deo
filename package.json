@@ -1,0 +1,13 @@
+{
+  "name": "han-pan-deo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "점진적 과부하 트래커와 근육 피로도 히트맵 PWA",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "stamp": "node tools/stamp.mjs",
+    "icons": "node tools/make-icons.mjs"
+  }
+}
